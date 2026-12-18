@@ -70,7 +70,7 @@
 
 <br><br>
 
-<img src="YOUR-GROUP-IMAGE-LINK" width="55"/>
+<img src="https://github.com/dulcie-i/dulcie-i/blob/5649a0b3defef0fa5b2e0eee5158e11dc19e01e7/b44ea99f0bdab0a54d4849cc1573c9a9.jpg" width="355"/>
 
 <br>
 
