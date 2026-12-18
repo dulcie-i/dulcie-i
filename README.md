@@ -28,7 +28,7 @@
 
 <br><br><br>
 
-<img src="https://raw.githubusercontent.com/dulcie-i/dulcie-i/898df4af8ee15c6b922a1b3c90f1bb6282fb1526/67fc4e6fd459396af8713a2bcb5c2ae0.gif" width="345"/>
+<img src="https://raw.githubusercontent.com/dulcie-i/dulcie-i/898df4af8ee15c6b922a1b3c90f1bb6282fb1526/67fc4e6fd459396af8713a2bcb5c2ae0.gif" width="365"/>
 
 <br><br>
 
