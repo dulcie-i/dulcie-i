@@ -9,9 +9,7 @@
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=header"/>
-
-<img src="YOUR-GOTHIC-DIVIDER-LINK" width="95%"/>
+<img src="https://github.com/dulcie-i/dulcie-i/blob/361807019213177f4263248d3a22f3b3def51579/957886584_1207178415067272_404124020705786433_n.jpg" width="85%"/>
 
 <br><br>
 
