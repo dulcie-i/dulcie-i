@@ -44,6 +44,12 @@
 
 <br><br><br>
 
+<br><br>
+
+<img src="https://github.com/dulcie-i/dulcie-i/blob/1a93fa0ebfa9ff6b4bc7e47d38129dd4f64ebd5a/958282657_1232244236038745_5942057903034433231_n.jpg" width="55%"/>
+
+<br><br><br>
+
 <h3>Nível 31</h3>
 
 <sub>✧ Infernal Soldier</sub>
