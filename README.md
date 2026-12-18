@@ -52,6 +52,11 @@
 
 <br><br><br>
 
+<br><br>
+
+<img src="https://github.com/dulcie-i/dulcie-i/blob/1e32dbb39df3367ecb3770d13fd393c022eb121b/0a6e574859612aa2664202ecc191ecee.jpg" width="355"/>
+
+<br>
 <sub>Off-line</sub>
 
 <br><br>
